@@ -76,12 +76,12 @@
     "ret": "2027-03-07"
    },
    "CAY": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "depart": "2027-01-14",
     "dest": "CAY",
     "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20CAY%20on%202027-01-14%20through%202027-01-21",
     "pax": 1,
-    "price": 4475.0,
+    "price": 4487.0,
     "provider": "Google Voos",
     "ret": "2027-01-21"
    },
@@ -116,24 +116,24 @@
     "ret": "2027-02-25"
    },
    "CTG": {
-    "checked": "2026-12-06",
-    "depart": "2027-02-09",
+    "checked": "2026-12-08",
+    "depart": "2026-12-15",
     "dest": "CTG",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20CTG%20on%202027-02-09%20through%202027-02-19",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20CTG%20on%202026-12-15%20through%202026-12-25",
     "pax": 1,
-    "price": 5126.0,
+    "price": 5103.0,
     "provider": "Google Voos",
-    "ret": "2027-02-19"
+    "ret": "2026-12-25"
    },
    "CUN": {
-    "checked": "2026-12-06",
-    "depart": "2027-02-09",
+    "checked": "2026-12-08",
+    "depart": "2027-02-23",
     "dest": "CUN",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20CUN%20on%202027-02-09%20through%202027-02-18",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20CUN%20on%202027-02-23%20through%202027-03-03",
     "pax": 1,
-    "price": 5281.0,
+    "price": 5646.0,
     "provider": "Google Voos",
-    "ret": "2027-02-18"
+    "ret": "2027-03-03"
    },
    "CWB": {
     "checked": "2026-12-07",
@@ -166,24 +166,14 @@
     "ret": "2026-12-14"
    },
    "EZE": {
-    "checked": "2026-12-06",
-    "depart": "2027-03-02",
+    "checked": "2026-12-08",
+    "depart": "2027-03-01",
     "dest": "EZE",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20EZE%20on%202027-03-02%20through%202027-03-06",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20EZE%20on%202027-03-01%20through%202027-03-08",
     "pax": 1,
-    "price": 3781.0,
+    "price": 4072.0,
     "provider": "Google Voos",
-    "ret": "2027-03-06"
-   },
-   "FCO": {
-    "checked": "2026-12-04",
-    "depart": "2026-12-05",
-    "dest": "FCO",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20FCO%20on%202026-12-05%20through%202026-12-08",
-    "pax": 1,
-    "price": 6815.0,
-    "provider": "Google Voos",
-    "ret": "2026-12-08"
+    "ret": "2027-03-08"
    },
    "FEN": {
     "checked": "2026-12-07",
@@ -196,12 +186,12 @@
     "ret": "2027-02-25"
    },
    "FLL": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "depart": "2027-02-09",
     "dest": "FLL",
     "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20FLL%20on%202027-02-09%20through%202027-02-19",
     "pax": 1,
-    "price": 5092.0,
+    "price": 5095.0,
     "provider": "Google Voos",
     "ret": "2027-02-19"
    },
@@ -276,14 +266,14 @@
     "ret": "2027-02-07"
    },
    "JFK": {
-    "checked": "2026-12-06",
-    "depart": "2027-02-18",
+    "checked": "2026-12-08",
+    "depart": "2027-01-29",
     "dest": "JFK",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20JFK%20on%202027-02-18%20through%202027-02-27",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20JFK%20on%202027-01-29%20through%202027-02-07",
     "pax": 1,
-    "price": 5827.0,
+    "price": 5065.0,
     "provider": "Google Voos",
-    "ret": "2027-02-27"
+    "ret": "2027-02-07"
    },
    "JJD": {
     "checked": "2026-12-07",
@@ -326,14 +316,14 @@
     "ret": "2027-01-20"
    },
    "LIS": {
-    "checked": "2026-12-06",
-    "depart": "2027-02-15",
+    "checked": "2026-12-08",
+    "depart": "2027-02-22",
     "dest": "LIS",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20LIS%20on%202027-02-15%20through%202027-02-24",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20LIS%20on%202027-02-22%20through%202027-02-26",
     "pax": 1,
-    "price": 5698.0,
+    "price": 5709.0,
     "provider": "Google Voos",
-    "ret": "2027-02-24"
+    "ret": "2027-02-26"
    },
    "MAB": {
     "checked": "2026-12-07",
@@ -366,14 +356,14 @@
     "ret": "2027-03-06"
    },
    "MCO": {
-    "checked": "2026-12-06",
-    "depart": "2027-01-26",
+    "checked": "2026-12-08",
+    "depart": "2026-12-10",
     "dest": "MCO",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20MCO%20on%202027-01-26%20through%202027-02-05",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20MCO%20on%202026-12-10%20through%202026-12-19",
     "pax": 1,
-    "price": 5441.0,
+    "price": 4976.0,
     "provider": "Google Voos",
-    "ret": "2027-02-05"
+    "ret": "2026-12-19"
    },
    "MCP": {
     "checked": "2026-12-07",
@@ -396,22 +386,22 @@
     "ret": "2026-12-30"
    },
    "MIA": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "depart": "2027-01-21",
     "dest": "MIA",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20MIA%20on%202027-01-21%20through%202027-01-24",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20MIA%20on%202027-01-21%20through%202027-01-28",
     "pax": 1,
-    "price": 3610.0,
+    "price": 3611.0,
     "provider": "Google Voos",
-    "ret": "2027-01-24"
+    "ret": "2027-01-28"
    },
    "MVD": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "depart": "2027-01-25",
     "dest": "MVD",
     "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20MVD%20on%202027-01-25%20through%202027-01-30",
     "pax": 1,
-    "price": 2489.0,
+    "price": 2493.0,
     "provider": "Google Voos",
     "ret": "2027-01-30"
    },
@@ -446,24 +436,24 @@
     "ret": "2027-02-08"
    },
    "OPO": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "depart": "2027-02-15",
     "dest": "OPO",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20OPO%20on%202027-02-15%20through%202027-02-25",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20OPO%20on%202027-02-15%20through%202027-02-23",
     "pax": 1,
-    "price": 7352.0,
+    "price": 6909.0,
     "provider": "Google Voos",
-    "ret": "2027-02-25"
+    "ret": "2027-02-23"
    },
    "PBM": {
-    "checked": "2026-12-06",
-    "depart": "2027-01-20",
+    "checked": "2026-12-08",
+    "depart": "2026-12-23",
     "dest": "PBM",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20PBM%20on%202027-01-20%20through%202027-01-30",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20PBM%20on%202026-12-23%20through%202027-01-02",
     "pax": 1,
-    "price": 2032.0,
+    "price": 2291.0,
     "provider": "Google Voos",
-    "ret": "2027-01-30"
+    "ret": "2027-01-02"
    },
    "PMW": {
     "checked": "2026-12-07",
@@ -486,42 +476,32 @@
     "ret": "2027-02-24"
    },
    "PTY": {
-    "checked": "2026-12-06",
-    "depart": "2026-12-17",
+    "checked": "2026-12-08",
+    "depart": "2026-12-15",
     "dest": "PTY",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20PTY%20on%202026-12-17%20through%202026-12-24",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20PTY%20on%202026-12-15%20through%202026-12-24",
     "pax": 1,
-    "price": 3819.0,
+    "price": 3803.0,
     "provider": "Google Voos",
     "ret": "2026-12-24"
    },
    "PUJ": {
-    "checked": "2026-12-06",
-    "depart": "2027-01-21",
+    "checked": "2026-12-08",
+    "depart": "2026-12-22",
     "dest": "PUJ",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20PUJ%20on%202027-01-21%20through%202027-01-26",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20PUJ%20on%202026-12-22%20through%202026-12-26",
     "pax": 1,
-    "price": 5384.0,
+    "price": 5383.0,
     "provider": "Google Voos",
-    "ret": "2027-01-26"
-   },
-   "RAO": {
-    "checked": "2026-12-04",
-    "depart": "2027-02-22",
-    "dest": "RAO",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20RAO%20on%202027-02-22%20through%202027-03-04",
-    "pax": 1,
-    "price": 817.0,
-    "provider": "Google Voos",
-    "ret": "2027-03-04"
+    "ret": "2026-12-26"
    },
    "SCL": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "depart": "2027-02-18",
     "dest": "SCL",
     "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20SCL%20on%202027-02-18%20through%202027-02-26",
     "pax": 1,
-    "price": 3107.0,
+    "price": 3109.0,
     "provider": "Google Voos",
     "ret": "2027-02-26"
    },
@@ -606,7 +586,7 @@
     "ret": "2027-02-26"
    }
   },
-  "offset": 35
+  "offset": 50
  },
  "history": {
   "BEL-AJU|qualquer|adulto|pp": [
@@ -882,6 +862,10 @@
    },
    {
     "t": "2026-12-07",
+    "v": 1264.0
+   },
+   {
+    "t": "2026-12-08",
     "v": 1264.0
    }
   ],
@@ -1164,6 +1148,10 @@
    },
    {
     "t": "2026-12-07",
+    "v": 724.0
+   },
+   {
+    "t": "2026-12-08",
     "v": 724.0
    }
   ],
@@ -1483,6 +1471,10 @@
    {
     "t": "2026-12-07",
     "v": 1246.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 1246.0
    }
   ],
   "BEL-CGH|qualquer|adulto|pp": [
@@ -1757,6 +1749,10 @@
    {
     "t": "2026-12-07",
     "v": 916.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 1016.0
    }
   ],
   "BEL-CGR|qualquer|adulto|pp": [
@@ -2013,6 +2009,10 @@
    {
     "t": "2026-12-07",
     "v": 929.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 982.0
    }
   ],
   "BEL-CTG|qualquer|adulto|pp": [
@@ -2296,6 +2296,10 @@
    },
    {
     "t": "2026-12-07",
+    "v": 916.0
+   },
+   {
+    "t": "2026-12-08",
     "v": 916.0
    }
   ],
@@ -2601,6 +2605,10 @@
    {
     "t": "2026-12-07",
     "v": 894.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 1048.0
    }
   ],
   "BEL-FOR|qualquer|adulto|pp": [
@@ -2883,6 +2891,10 @@
    {
     "t": "2026-12-07",
     "v": 511.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 511.0
    }
   ],
   "BEL-FOR|qualquer|familia|pp": [
@@ -3146,6 +3158,10 @@
    },
    {
     "t": "2026-12-07",
+    "v": 1253.0
+   },
+   {
+    "t": "2026-12-08",
     "v": 1253.0
    }
   ],
@@ -3423,6 +3439,10 @@
    {
     "t": "2026-12-07",
     "v": 643.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 643.0
    }
   ],
   "BEL-GRU|qualquer|familia|pp": [
@@ -3679,6 +3699,10 @@
    {
     "t": "2026-12-07",
     "v": 902.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 902.0
    }
   ],
   "BEL-IGU|qualquer|adulto|pp": [
@@ -3833,6 +3857,10 @@
    {
     "t": "2026-12-05",
     "v": 1727.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 1431.0
    }
   ],
   "BEL-IMP|qualquer|adulto|pp": [
@@ -4379,6 +4407,10 @@
    {
     "t": "2026-12-07",
     "v": 754.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 754.0
    }
   ],
   "BEL-MAD|qualquer|adulto|pp": [
@@ -4659,6 +4691,10 @@
    {
     "t": "2026-12-07",
     "v": 540.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 540.0
    }
   ],
   "BEL-MCO|qualquer|adulto|pp": [
@@ -4938,6 +4974,10 @@
    },
    {
     "t": "2026-12-07",
+    "v": 309.0
+   },
+   {
+    "t": "2026-12-08",
     "v": 309.0
    }
   ],
@@ -5751,6 +5791,10 @@
    {
     "t": "2026-12-07",
     "v": 1331.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 1331.0
    }
   ],
   "BEL-NVT|qualquer|adulto|pp": [
@@ -6399,6 +6443,10 @@
    {
     "t": "2026-12-07",
     "v": 1167.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 1167.0
    }
   ],
   "BEL-POA|qualquer|adulto|pp": [
@@ -6665,6 +6713,10 @@
    {
     "t": "2026-12-07",
     "v": 768.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 798.0
    }
   ],
   "BEL-PTY|qualquer|adulto|pp": [
@@ -7503,6 +7555,10 @@
    {
     "t": "2026-12-07",
     "v": 824.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 824.0
    }
   ],
   "BEL-SDU|qualquer|familia|pp": [
@@ -7793,6 +7849,10 @@
    {
     "t": "2026-12-07",
     "v": 1150.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 1150.0
    }
   ],
   "BEL-SSA|qualquer|adulto|pp": [
@@ -8026,6 +8086,10 @@
    },
    {
     "t": "2026-12-07",
+    "v": 867.0
+   },
+   {
+    "t": "2026-12-08",
     "v": 867.0
    }
   ],
@@ -8291,6 +8355,10 @@
    {
     "t": "2026-12-07",
     "v": 1092.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 1092.0
    }
   ],
   "BEL-STM|qualquer|familia|pp": [
@@ -8526,6 +8594,10 @@
    },
    {
     "t": "2026-12-07",
+    "v": 876.0
+   },
+   {
+    "t": "2026-12-08",
     "v": 876.0
    }
   ],
@@ -8781,6 +8853,10 @@
    {
     "t": "2026-12-07",
     "v": 763.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 783.0
    }
   ],
   "BEL-VCP|qualquer|familia|pp": [
@@ -9037,6 +9113,10 @@
    {
     "t": "2026-12-07",
     "v": 1335.0
+   },
+   {
+    "t": "2026-12-08",
+    "v": 1335.0
    }
   ],
   "BEL-XAP|qualquer|adulto|pp": [
@@ -9278,6 +9358,10 @@
   "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-do-inter-loop-3/",
   "https://pontospravoar.com/transfira-pontos-itau-azul-fidelidade-ganhe-ate-100-porcento-bonus/",
   "https://pontospravoar.com/receba-ate-100-porcento-bonus-transferencia-pontos-inter-loop-azul-fidelidade/",
-  "https://pontospravoar.com/acaba-hoje-transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/"
+  "https://pontospravoar.com/acaba-hoje-transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/",
+  "https://passageirodeprimeira.com/azul-oferece-ate-120-bonus-transferencias-premmia-cpm-a-partir-r-1532/",
+  "https://pontospravoar.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-do-itau/",
+  "https://pontospravoar.com/voltou-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-do-premmia/",
+  "https://pontospravoar.com/alerta-ppv-voos-para-maceio-a-partir-de-8-400-pontos-azul-fidelidade/"
  ]
 }
