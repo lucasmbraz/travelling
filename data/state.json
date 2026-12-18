@@ -40,16 +40,6 @@
     "provider": "Google Voos",
     "ret": "2027-03-09"
    },
-   "FOR": {
-    "checked": "2026-12-17",
-    "depart": "2027-02-18",
-    "dest": "FOR",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20FOR%20on%202027-02-18%20through%202027-02-23",
-    "pax": 1,
-    "price": 776.0,
-    "provider": "Google Voos",
-    "ret": "2027-02-23"
-   },
    "IGU": {
     "checked": "2026-12-18",
     "depart": "2027-03-06",
@@ -69,16 +59,6 @@
     "price": 4019.0,
     "provider": "Google Voos",
     "ret": "2027-02-23"
-   },
-   "NAT": {
-    "checked": "2026-12-17",
-    "depart": "2027-01-29",
-    "dest": "NAT",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20NAT%20on%202027-01-29%20through%202027-02-06",
-    "pax": 1,
-    "price": 1638.0,
-    "provider": "Google Voos",
-    "ret": "2027-02-06"
    },
    "PMW": {
     "checked": "2026-12-17",
@@ -101,7 +81,7 @@
     "ret": "2027-03-14"
    }
   },
-  "offset": 45
+  "offset": 60
  },
  "history": {
   "BEL-AJU|qualquer|adulto|pp": [
@@ -9840,6 +9820,8 @@
   "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito/",
   "https://pontospravoar.com/azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros-incluindo-livelo/",
   "https://pontospravoar.com/receba-ate-60-porcento-bonus-transformar-cashback-meliuz-pontos-azul-fidelidade/",
-  "https://pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-pontos-picpay/"
+  "https://pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-pontos-picpay/",
+  "https://passageirodeprimeira.com/premmia-e-livelo-anunciam-parceria-com-10-de-bonus-no-lancamento-cpm-a-partir-de-r-3326/",
+  "https://pontospravoar.com/nova-parceria-livelo-oferece-10-porcento-bonus-transferencia-pontos-premmia/"
  ]
 }
