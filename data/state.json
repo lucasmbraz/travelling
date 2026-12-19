@@ -2,7 +2,6 @@
  "alerted": {
   "BEL-BSB|qualquer|familia|pp": 1193.0,
   "BEL-CGB|qualquer|adulto|pp": 1118.0,
-  "BEL-CGH|qualquer|adulto|pp": 896.0,
   "BEL-CNF|qualquer|adulto|pp": 929.0,
   "BEL-FLN|qualquer|adulto|pp": 772.0,
   "BEL-FOR|qualquer|adulto|pp": 442.0,
@@ -29,29 +28,9 @@
     "price": 13070.0,
     "provider": "Google Voos",
     "ret": "2027-01-19"
-   },
-   "IGU": {
-    "checked": "2026-12-18",
-    "depart": "2027-03-06",
-    "dest": "IGU",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20IGU%20on%202027-03-06%20through%202027-03-16",
-    "pax": 1,
-    "price": 1527.0,
-    "provider": "Google Voos",
-    "ret": "2027-03-16"
-   },
-   "LIM": {
-    "checked": "2026-12-18",
-    "depart": "2027-02-18",
-    "dest": "LIM",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20LIM%20on%202027-02-18%20through%202027-02-23",
-    "pax": 1,
-    "price": 4019.0,
-    "provider": "Google Voos",
-    "ret": "2027-02-23"
    }
   },
-  "offset": 20
+  "offset": 35
  },
  "history": {
   "BEL-AJU|qualquer|adulto|pp": [
@@ -719,7 +698,7 @@
    },
    {
     "t": "2026-12-19",
-    "v": 2903.0
+    "v": 2640.0
    }
   ],
   "BEL-BSB|qualquer|familia|pp": [
@@ -1406,6 +1385,10 @@
    {
     "t": "2026-12-17",
     "v": 896.0
+   },
+   {
+    "t": "2026-12-19",
+    "v": 2477.0
    }
   ],
   "BEL-CGR|qualquer|adulto|pp": [
@@ -4744,6 +4727,10 @@
    {
     "t": "2026-11-23",
     "v": 5883.0
+   },
+   {
+    "t": "2026-12-19",
+    "v": 5934.0
    }
   ],
   "BEL-MCP|qualquer|adulto|pp": [
@@ -5057,7 +5044,7 @@
    },
    {
     "t": "2026-12-19",
-    "v": 990.0
+    "v": 938.0
    }
   ],
   "BEL-MCZ|Fim de ano|adulto|pp": [
