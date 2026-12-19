@@ -30,16 +30,6 @@
     "provider": "Google Voos",
     "ret": "2027-01-19"
    },
-   "FEN": {
-    "checked": "2026-12-15",
-    "depart": "2027-02-27",
-    "dest": "FEN",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20FEN%20on%202027-02-27%20through%202027-03-09",
-    "pax": 1,
-    "price": 1964.0,
-    "provider": "Google Voos",
-    "ret": "2027-03-09"
-   },
    "IGU": {
     "checked": "2026-12-18",
     "depart": "2027-03-06",
@@ -59,29 +49,9 @@
     "price": 4019.0,
     "provider": "Google Voos",
     "ret": "2027-02-23"
-   },
-   "PMW": {
-    "checked": "2026-12-17",
-    "depart": "2027-01-02",
-    "dest": "PMW",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20PMW%20on%202027-01-02%20through%202027-01-08",
-    "pax": 1,
-    "price": 3347.0,
-    "provider": "Google Voos",
-    "ret": "2027-01-08"
-   },
-   "STM": {
-    "checked": "2026-12-17",
-    "depart": "2027-03-09",
-    "dest": "STM",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20STM%20on%202027-03-09%20through%202027-03-14",
-    "pax": 1,
-    "price": 1284.0,
-    "provider": "Google Voos",
-    "ret": "2027-03-14"
    }
   },
-  "offset": 60
+  "offset": 20
  },
  "history": {
   "BEL-AJU|qualquer|adulto|pp": [
@@ -187,6 +157,10 @@
   "BEL-BKK|qualquer|adulto|pp": [
    {
     "t": "2026-12-18",
+    "v": 9623.0
+   },
+   {
+    "t": "2026-12-19",
     "v": 9623.0
    }
   ],
@@ -742,6 +716,10 @@
    {
     "t": "2026-12-18",
     "v": 2487.0
+   },
+   {
+    "t": "2026-12-19",
+    "v": 2903.0
    }
   ],
   "BEL-BSB|qualquer|familia|pp": [
@@ -761,6 +739,10 @@
    },
    {
     "t": "2026-12-18",
+    "v": 2081.0
+   },
+   {
+    "t": "2026-12-19",
     "v": 2081.0
    }
   ],
@@ -1718,6 +1700,10 @@
    {
     "t": "2026-12-18",
     "v": 13070.0
+   },
+   {
+    "t": "2026-12-19",
+    "v": 13070.0
    }
   ],
   "BEL-CUN|qualquer|adulto|pp": [
@@ -2396,6 +2382,10 @@
    {
     "t": "2026-12-18",
     "v": 1026.0
+   },
+   {
+    "t": "2026-12-19",
+    "v": 1026.0
    }
   ],
   "BEL-FOR|qualquer|adulto|pp": [
@@ -2717,6 +2707,10 @@
    },
    {
     "t": "2026-12-18",
+    "v": 578.0
+   },
+   {
+    "t": "2026-12-19",
     "v": 578.0
    }
   ],
@@ -3318,6 +3312,10 @@
    {
     "t": "2026-12-18",
     "v": 1599.0
+   },
+   {
+    "t": "2026-12-19",
+    "v": 1599.0
    }
   ],
   "BEL-GRU|qualquer|familia|pp": [
@@ -3780,6 +3778,10 @@
    {
     "t": "2026-12-18",
     "v": 1527.0
+   },
+   {
+    "t": "2026-12-19",
+    "v": 1527.0
    }
   ],
   "BEL-IMP|qualquer|adulto|pp": [
@@ -3990,6 +3992,10 @@
    {
     "t": "2026-12-18",
     "v": 1847.0
+   },
+   {
+    "t": "2026-12-19",
+    "v": 1847.0
    }
   ],
   "BEL-LDB|qualquer|adulto|pp": [
@@ -4093,6 +4099,10 @@
    },
    {
     "t": "2026-12-18",
+    "v": 4019.0
+   },
+   {
+    "t": "2026-12-19",
     "v": 4019.0
    }
   ],
@@ -4720,6 +4730,10 @@
    {
     "t": "2026-12-18",
     "v": 1281.0
+   },
+   {
+    "t": "2026-12-19",
+    "v": 1281.0
    }
   ],
   "BEL-MCO|qualquer|adulto|pp": [
@@ -5039,6 +5053,10 @@
    },
    {
     "t": "2026-12-18",
+    "v": 990.0
+   },
+   {
+    "t": "2026-12-19",
     "v": 990.0
    }
   ],
@@ -6922,6 +6940,10 @@
    {
     "t": "2026-12-18",
     "v": 1118.0
+   },
+   {
+    "t": "2026-12-19",
+    "v": 1118.0
    }
   ],
   "BEL-PTY|qualquer|adulto|pp": [
@@ -8114,6 +8136,10 @@
    {
     "t": "2026-12-18",
     "v": 1836.0
+   },
+   {
+    "t": "2026-12-19",
+    "v": 1839.0
    }
   ],
   "BEL-SSA|qualquer|adulto|pp": [
@@ -9246,6 +9272,10 @@
    {
     "t": "2026-12-18",
     "v": 703.0
+   },
+   {
+    "t": "2026-12-19",
+    "v": 703.0
    }
   ],
   "BEL-VCP|qualquer|familia|pp": [
@@ -9257,6 +9287,10 @@
   "BEL-VDC|qualquer|adulto|pp": [
    {
     "t": "2026-12-18",
+    "v": 1479.0
+   },
+   {
+    "t": "2026-12-19",
     "v": 1479.0
    }
   ],
@@ -9628,6 +9662,10 @@
    {
     "t": "2026-12-18",
     "v": 5596.0
+   },
+   {
+    "t": "2026-12-19",
+    "v": 5596.0
    }
   ]
  },
@@ -9822,6 +9860,8 @@
   "https://pontospravoar.com/receba-ate-60-porcento-bonus-transformar-cashback-meliuz-pontos-azul-fidelidade/",
   "https://pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-pontos-picpay/",
   "https://passageirodeprimeira.com/premmia-e-livelo-anunciam-parceria-com-10-de-bonus-no-lancamento-cpm-a-partir-de-r-3326/",
-  "https://pontospravoar.com/nova-parceria-livelo-oferece-10-porcento-bonus-transferencia-pontos-premmia/"
+  "https://pontospravoar.com/nova-parceria-livelo-oferece-10-porcento-bonus-transferencia-pontos-premmia/",
+  "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-transferencia-de-pontos-do-cartao/",
+  "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros/"
  ]
 }
