@@ -2,8 +2,6 @@
  "alerted": {
   "BEL-BSB|qualquer|adulto|pp": 1198.0,
   "BEL-BSB|qualquer|familia|pp": 1193.0,
-  "BEL-CGB|qualquer|adulto|pp": 1118.0,
-  "BEL-CWB|qualquer|adulto|pp": 1062.0,
   "BEL-FLN|qualquer|adulto|pp": 772.0,
   "BEL-FOR|qualquer|adulto|pp": 442.0,
   "BEL-FOR|qualquer|familia|pp": 925.0,
@@ -14,7 +12,6 @@
   "BEL-PMW|qualquer|adulto|pp": 1104.0,
   "BEL-POA|qualquer|adulto|pp": 768.0,
   "BEL-RAO|qualquer|adulto|pp": 817.0,
-  "BEL-SDU|qualquer|adulto|pp": 824.0,
   "BEL-SSA|qualquer|adulto|pp": 830.0,
   "BEL-THE|qualquer|adulto|pp": 876.0,
   "BEL-VCP|qualquer|adulto|pp": 668.0,
@@ -32,6 +29,46 @@
     "provider": "Google Voos",
     "ret": "2027-02-26"
    },
+   "BSB": {
+    "checked": "2026-12-22",
+    "depart": "2027-01-16",
+    "dest": "BSB",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20BSB%20on%202027-01-16%20through%202027-01-20",
+    "pax": 1,
+    "price": 1738.0,
+    "provider": "Google Voos",
+    "ret": "2027-01-20"
+   },
+   "CGB": {
+    "checked": "2026-12-22",
+    "depart": "2027-03-10",
+    "dest": "CGB",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20CGB%20on%202027-03-10%20through%202027-03-18",
+    "pax": 1,
+    "price": 1228.0,
+    "provider": "Google Voos",
+    "ret": "2027-03-18"
+   },
+   "CGH": {
+    "checked": "2026-12-22",
+    "depart": "2027-01-29",
+    "dest": "CGH",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20CGH%20on%202027-01-29%20through%202027-02-08",
+    "pax": 1,
+    "price": 1315.0,
+    "provider": "Google Voos",
+    "ret": "2027-02-08"
+   },
+   "CNF": {
+    "checked": "2026-12-22",
+    "depart": "2027-01-29",
+    "dest": "CNF",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20CNF%20on%202027-01-29%20through%202027-02-08",
+    "pax": 1,
+    "price": 1566.0,
+    "provider": "Google Voos",
+    "ret": "2027-02-08"
+   },
    "CTG": {
     "checked": "2026-12-20",
     "depart": "2027-03-04",
@@ -43,14 +80,14 @@
     "ret": "2027-03-10"
    },
    "CWB": {
-    "checked": "2026-12-20",
-    "depart": "2027-03-03",
+    "checked": "2026-12-22",
+    "depart": "2027-01-27",
     "dest": "CWB",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20CWB%20on%202027-03-03%20through%202027-03-13",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20CWB%20on%202027-01-27%20through%202027-01-31",
     "pax": 1,
-    "price": 1062.0,
+    "price": 1274.0,
     "provider": "Google Voos",
-    "ret": "2027-03-13"
+    "ret": "2027-01-31"
    },
    "EZE": {
     "checked": "2026-12-20",
@@ -72,6 +109,16 @@
     "provider": "Google Voos",
     "ret": "2027-03-06"
    },
+   "FLN": {
+    "checked": "2026-12-22",
+    "depart": "2027-01-18",
+    "dest": "FLN",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20FLN%20on%202027-01-18%20through%202027-01-26",
+    "pax": 1,
+    "price": 1885.0,
+    "provider": "Google Voos",
+    "ret": "2027-01-26"
+   },
    "FOR": {
     "checked": "2026-12-21",
     "depart": "2027-01-30",
@@ -81,6 +128,16 @@
     "price": 556.0,
     "provider": "Google Voos",
     "ret": "2027-02-03"
+   },
+   "GYN": {
+    "checked": "2026-12-22",
+    "depart": "2026-12-29",
+    "dest": "GYN",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20GYN%20on%202026-12-29%20through%202027-01-07",
+    "pax": 1,
+    "price": 3104.0,
+    "provider": "Google Voos",
+    "ret": "2027-01-07"
    },
    "IOS": {
     "checked": "2026-12-21",
@@ -152,6 +209,16 @@
     "provider": "Google Voos",
     "ret": "2027-03-17"
    },
+   "SDU": {
+    "checked": "2026-12-22",
+    "depart": "2027-02-08",
+    "dest": "SDU",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20SDU%20on%202027-02-08%20through%202027-02-18",
+    "pax": 1,
+    "price": 1325.0,
+    "provider": "Google Voos",
+    "ret": "2027-02-18"
+   },
    "STM": {
     "checked": "2026-12-21",
     "depart": "2027-02-28",
@@ -163,7 +230,7 @@
     "ret": "2027-03-10"
    }
   },
-  "offset": 15
+  "offset": 30
  },
  "history": {
   "BEL-AJU|qualquer|adulto|pp": [
@@ -518,6 +585,10 @@
    {
     "t": "2026-12-21",
     "v": 1542.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 1542.0
    }
   ],
   "BEL-BSB|qualquer|adulto|pp": [
@@ -852,6 +923,10 @@
    {
     "t": "2026-12-21",
     "v": 1198.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 1193.0
    }
   ],
   "BEL-BSB|qualquer|familia|pp": [
@@ -883,6 +958,10 @@
    },
    {
     "t": "2026-12-21",
+    "v": 2081.0
+   },
+   {
+    "t": "2026-12-22",
     "v": 2081.0
    }
   ],
@@ -1236,6 +1315,10 @@
    {
     "t": "2026-12-17",
     "v": 1178.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 1228.0
    }
   ],
   "BEL-CGH|qualquer|adulto|pp": [
@@ -1558,6 +1641,10 @@
    {
     "t": "2026-12-21",
     "v": 2476.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 1315.0
    }
   ],
   "BEL-CGR|qualquer|adulto|pp": [
@@ -1838,6 +1925,10 @@
    {
     "t": "2026-12-21",
     "v": 1584.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 1566.0
    }
   ],
   "BEL-CTG|qualquer|adulto|pp": [
@@ -2190,6 +2281,10 @@
    {
     "t": "2026-12-21",
     "v": 1062.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 1274.0
    }
   ],
   "BEL-CXJ|qualquer|adulto|pp": [
@@ -2315,6 +2410,10 @@
    },
    {
     "t": "2026-12-21",
+    "v": 2146.0
+   },
+   {
+    "t": "2026-12-22",
     "v": 2146.0
    }
   ],
@@ -2603,6 +2702,10 @@
    },
    {
     "t": "2026-12-21",
+    "v": 1026.0
+   },
+   {
+    "t": "2026-12-22",
     "v": 1026.0
    }
   ],
@@ -2937,6 +3040,10 @@
    },
    {
     "t": "2026-12-21",
+    "v": 556.0
+   },
+   {
+    "t": "2026-12-22",
     "v": 556.0
    }
   ],
@@ -3546,6 +3653,10 @@
    {
     "t": "2026-12-21",
     "v": 2494.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 2483.0
    }
   ],
   "BEL-GRU|qualquer|familia|pp": [
@@ -3842,6 +3953,10 @@
    {
     "t": "2026-12-21",
     "v": 1193.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 1188.0
    }
   ],
   "BEL-IGU|qualquer|adulto|pp": [
@@ -4096,6 +4211,10 @@
    {
     "t": "2026-12-21",
     "v": 2059.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 2059.0
    }
   ],
   "BEL-JJD|qualquer|adulto|pp": [
@@ -4249,6 +4368,10 @@
    },
    {
     "t": "2026-12-21",
+    "v": 1847.0
+   },
+   {
+    "t": "2026-12-22",
     "v": 1847.0
    }
   ],
@@ -4668,6 +4791,10 @@
    {
     "t": "2026-12-21",
     "v": 782.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 782.0
    }
   ],
   "BEL-MAD|qualquer|adulto|pp": [
@@ -4999,6 +5126,10 @@
    },
    {
     "t": "2026-12-21",
+    "v": 1146.0
+   },
+   {
+    "t": "2026-12-22",
     "v": 1146.0
    }
   ],
@@ -5343,6 +5474,10 @@
    },
    {
     "t": "2026-12-21",
+    "v": 391.0
+   },
+   {
+    "t": "2026-12-22",
     "v": 391.0
    }
   ],
@@ -5933,6 +6068,10 @@
    },
    {
     "t": "2026-12-21",
+    "v": 2935.0
+   },
+   {
+    "t": "2026-12-22",
     "v": 2935.0
    }
   ],
@@ -6956,6 +7095,10 @@
    {
     "t": "2026-12-21",
     "v": 1104.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 1104.0
    }
   ],
   "BEL-POA|qualquer|adulto|pp": [
@@ -7882,6 +8025,10 @@
    {
     "t": "2026-12-21",
     "v": 3097.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 3097.0
    }
   ],
   "BEL-SDU|qualquer|adulto|pp": [
@@ -8164,6 +8311,10 @@
    {
     "t": "2026-12-17",
     "v": 850.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 1325.0
    }
   ],
   "BEL-SDU|qualquer|familia|pp": [
@@ -8501,6 +8652,10 @@
    },
    {
     "t": "2026-12-21",
+    "v": 1839.0
+   },
+   {
+    "t": "2026-12-22",
     "v": 1839.0
    }
   ],
@@ -9076,6 +9231,10 @@
    {
     "t": "2026-12-21",
     "v": 1532.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 1532.0
    }
   ],
   "BEL-STM|qualquer|familia|pp": [
@@ -9650,6 +9809,10 @@
    {
     "t": "2026-12-21",
     "v": 703.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 703.0
    }
   ],
   "BEL-VCP|qualquer|familia|pp": [
@@ -9673,6 +9836,10 @@
    },
    {
     "t": "2026-12-21",
+    "v": 1479.0
+   },
+   {
+    "t": "2026-12-22",
     "v": 1479.0
    }
   ],
