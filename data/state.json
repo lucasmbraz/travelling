@@ -69,16 +69,6 @@
     "provider": "Google Voos",
     "ret": "2027-02-08"
    },
-   "CTG": {
-    "checked": "2026-12-20",
-    "depart": "2027-03-04",
-    "dest": "CTG",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20CTG%20on%202027-03-04%20through%202027-03-10",
-    "pax": 1,
-    "price": 5076.0,
-    "provider": "Google Voos",
-    "ret": "2027-03-10"
-   },
    "CWB": {
     "checked": "2026-12-22",
     "depart": "2027-01-27",
@@ -90,14 +80,14 @@
     "ret": "2027-01-31"
    },
    "EZE": {
-    "checked": "2026-12-20",
-    "depart": "2027-02-17",
+    "checked": "2026-12-22",
+    "depart": "2027-01-28",
     "dest": "EZE",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20EZE%20on%202027-02-17%20through%202027-02-23",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20EZE%20on%202027-01-28%20through%202027-02-06",
     "pax": 1,
-    "price": 4317.0,
+    "price": 4757.0,
     "provider": "Google Voos",
-    "ret": "2027-02-23"
+    "ret": "2027-02-06"
    },
    "FEN": {
     "checked": "2026-12-21",
@@ -179,16 +169,6 @@
     "provider": "Google Voos",
     "ret": "2027-03-06"
    },
-   "MVD": {
-    "checked": "2026-12-20",
-    "depart": "2027-01-22",
-    "dest": "MVD",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20MVD%20on%202027-01-22%20through%202027-01-26",
-    "pax": 1,
-    "price": 2935.0,
-    "provider": "Google Voos",
-    "ret": "2027-01-26"
-   },
    "PMW": {
     "checked": "2026-12-21",
     "depart": "2027-02-25",
@@ -198,16 +178,6 @@
     "price": 1104.0,
     "provider": "Google Voos",
     "ret": "2027-03-07"
-   },
-   "SCL": {
-    "checked": "2026-12-20",
-    "depart": "2027-03-10",
-    "dest": "SCL",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20SCL%20on%202027-03-10%20through%202027-03-17",
-    "pax": 1,
-    "price": 3097.0,
-    "provider": "Google Voos",
-    "ret": "2027-03-17"
    },
    "SDU": {
     "checked": "2026-12-22",
@@ -230,7 +200,7 @@
     "ret": "2027-03-10"
    }
   },
-  "offset": 30
+  "offset": 45
  },
  "history": {
   "BEL-AJU|qualquer|adulto|pp": [
@@ -2361,6 +2331,10 @@
    {
     "t": "2026-12-21",
     "v": 4317.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 4757.0
    }
   ],
   "BEL-FEN|qualquer|adulto|pp": [
@@ -3329,6 +3303,10 @@
    {
     "t": "2026-12-17",
     "v": 1417.0
+   },
+   {
+    "t": "2026-12-22",
+    "v": 1225.0
    }
   ],
   "BEL-GIG|qualquer|familia|pp": [
@@ -4138,6 +4116,10 @@
    },
    {
     "t": "2026-12-21",
+    "v": 3212.0
+   },
+   {
+    "t": "2026-12-22",
     "v": 3212.0
    }
   ],
