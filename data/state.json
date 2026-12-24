@@ -40,16 +40,6 @@
     "provider": "Google Voos",
     "ret": "2027-03-04"
    },
-   "EZE": {
-    "checked": "2026-12-22",
-    "depart": "2027-01-28",
-    "dest": "EZE",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20EZE%20on%202027-01-28%20through%202027-02-06",
-    "pax": 1,
-    "price": 4757.0,
-    "provider": "Google Voos",
-    "ret": "2027-02-06"
-   },
    "FEN": {
     "checked": "2026-12-23",
     "depart": "2027-01-24",
@@ -141,7 +131,7 @@
     "ret": "2027-03-10"
    }
   },
-  "offset": 35
+  "offset": 50
  },
  "history": {
   "BEL-AJU|qualquer|adulto|pp": [
@@ -1592,6 +1582,10 @@
    {
     "t": "2026-12-23",
     "v": 1315.0
+   },
+   {
+    "t": "2026-12-24",
+    "v": 3451.0
    }
   ],
   "BEL-CGR|qualquer|adulto|pp": [
@@ -10554,6 +10548,7 @@
   "https://passageirodeprimeira.com/premmia-e-livelo-anunciam-parceria-com-10-de-bonus-no-lancamento-cpm-a-partir-de-r-3326/",
   "https://pontospravoar.com/nova-parceria-livelo-oferece-10-porcento-bonus-transferencia-pontos-premmia/",
   "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-transferencia-de-pontos-do-cartao/",
-  "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros/"
+  "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros/",
+  "https://passageirodeprimeira.com/quando-vale-a-pena-transferir-pontos-livelo-para-o-latam-pass/"
  ]
 }
