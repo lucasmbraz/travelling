@@ -8,7 +8,6 @@
   "BEL-GYN|qualquer|adulto|pp": 768.0,
   "BEL-MAB|qualquer|adulto|pp": 734.0,
   "BEL-MAO|qualquer|adulto|pp": 776.0,
-  "BEL-MCP|qualquer|adulto|pp": 297.0,
   "BEL-PMW|qualquer|adulto|pp": 1104.0,
   "BEL-POA|qualquer|adulto|pp": 768.0,
   "BEL-RAO|qualquer|adulto|pp": 817.0,
@@ -20,7 +19,7 @@
  },
  "anywhere": {
   "deals": {},
-  "offset": 42
+  "offset": 57
  },
  "history": {
   "BEL-AJU|qualquer|adulto|pp": [
