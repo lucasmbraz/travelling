@@ -71,7 +71,7 @@
     "ret": "2027-02-07"
    }
   },
-  "offset": 19
+  "offset": 34
  },
  "history": {
   "BEL-AJU|qualquer|adulto|pp": [
@@ -4648,6 +4648,10 @@
    {
     "t": "2026-09-28",
     "v": 3956.0
+   },
+   {
+    "t": "2026-12-27",
+    "v": 4698.0
    }
   ],
   "BEL-LIS|qualquer|familia|pp": [
