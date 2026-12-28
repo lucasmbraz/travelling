@@ -110,6 +110,16 @@
     "provider": "Google Voos",
     "ret": "2027-02-18"
    },
+   "OPO": {
+    "checked": "2026-12-28",
+    "depart": "2027-02-17",
+    "dest": "OPO",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20OPO%20on%202027-02-17%20through%202027-02-22",
+    "pax": 1,
+    "price": 7461.0,
+    "provider": "Google Voos",
+    "ret": "2027-02-22"
+   },
    "PUJ": {
     "checked": "2026-12-28",
     "depart": "2027-01-09",
@@ -129,9 +139,19 @@
     "price": 3170.0,
     "provider": "Google Voos",
     "ret": "2027-03-03"
+   },
+   "VDC": {
+    "checked": "2026-12-28",
+    "depart": "2027-01-26",
+    "dest": "VDC",
+    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20VDC%20on%202027-01-26%20through%202027-02-05",
+    "pax": 1,
+    "price": 1828.0,
+    "provider": "Google Voos",
+    "ret": "2027-02-05"
    }
   },
-  "offset": 49
+  "offset": 64
  },
  "history": {
   "BEL-AJU|qualquer|adulto|pp": [
@@ -1956,6 +1976,12 @@
     "v": 1578.0
    }
   ],
+  "BEL-CPV|qualquer|adulto|pp": [
+   {
+    "t": "2026-12-28",
+    "v": 1971.0
+   }
+  ],
   "BEL-CTG|qualquer|adulto|pp": [
    {
     "t": "2026-09-28",
@@ -2334,6 +2360,10 @@
    {
     "t": "2026-12-23",
     "v": 1274.0
+   },
+   {
+    "t": "2026-12-28",
+    "v": 1208.0
    }
   ],
   "BEL-CXJ|qualquer|adulto|pp": [
@@ -2811,7 +2841,7 @@
    },
    {
     "t": "2026-12-28",
-    "v": 1425.0
+    "v": 1315.0
    }
   ],
   "BEL-FOR|qualquer|adulto|pp": [
@@ -4655,7 +4685,7 @@
    },
    {
     "t": "2026-12-28",
-    "v": 4357.0
+    "v": 2079.0
    }
   ],
   "BEL-LDB|qualquer|adulto|pp": [
@@ -7018,6 +7048,10 @@
    {
     "t": "2026-09-28",
     "v": 3950.0
+   },
+   {
+    "t": "2026-12-28",
+    "v": 7461.0
    }
   ],
   "BEL-PBM|qualquer|adulto|pp": [
