@@ -2,9 +2,9 @@
  "alerted": {
   "BEL-BSB|qualquer|familia|pp": 1193.0,
   "BEL-CGB|qualquer|adulto|pp": 1116.0,
-  "BEL-FOR|qualquer|adulto|pp": 442.0,
   "BEL-FOR|qualquer|familia|pp": 925.0,
   "BEL-GRU|qualquer|adulto|pp": 818.0,
+  "BEL-GYN|qualquer|adulto|pp": 1034.0,
   "BEL-MAB|qualquer|adulto|pp": 734.0,
   "BEL-MAO|qualquer|adulto|pp": 776.0,
   "BEL-PMW|qualquer|adulto|pp": 1104.0,
@@ -48,16 +48,6 @@
     "provider": "Google Voos",
     "ret": "2027-03-02"
    },
-   "MVD": {
-    "checked": "2026-12-28",
-    "depart": "2027-02-14",
-    "dest": "MVD",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20MVD%20on%202027-02-14%20through%202027-02-18",
-    "pax": 1,
-    "price": 2418.0,
-    "provider": "Google Voos",
-    "ret": "2027-02-18"
-   },
    "OPO": {
     "checked": "2026-12-28",
     "depart": "2027-02-17",
@@ -78,16 +68,6 @@
     "provider": "Google Voos",
     "ret": "2027-01-19"
    },
-   "SCL": {
-    "checked": "2026-12-28",
-    "depart": "2027-02-23",
-    "dest": "SCL",
-    "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20BEL%20to%20SCL%20on%202027-02-23%20through%202027-03-03",
-    "pax": 1,
-    "price": 3170.0,
-    "provider": "Google Voos",
-    "ret": "2027-03-03"
-   },
    "VDC": {
     "checked": "2026-12-28",
     "depart": "2027-01-26",
@@ -99,7 +79,7 @@
     "ret": "2027-02-05"
    }
   },
-  "offset": 25
+  "offset": 40
  },
  "history": {
   "BEL-AJU|qualquer|adulto|pp": [
@@ -863,7 +843,7 @@
    },
    {
     "t": "2026-12-29",
-    "v": 2611.0
+    "v": 1409.0
    }
   ],
   "BEL-BSB|qualquer|familia|pp": [
@@ -1941,7 +1921,7 @@
    },
    {
     "t": "2026-12-29",
-    "v": 3233.0
+    "v": 1652.0
    }
   ],
   "BEL-CPV|qualquer|adulto|pp": [
@@ -2023,7 +2003,7 @@
    },
    {
     "t": "2026-12-29",
-    "v": 5778.0
+    "v": 4754.0
    }
   ],
   "BEL-CUZ|qualquer|adulto|pp": [
@@ -4183,7 +4163,7 @@
    },
    {
     "t": "2026-12-29",
-    "v": 2508.0
+    "v": 1034.0
    }
   ],
   "BEL-IGU|qualquer|adulto|pp": [
@@ -8780,6 +8760,10 @@
    {
     "t": "2026-12-23",
     "v": 1325.0
+   },
+   {
+    "t": "2026-12-29",
+    "v": 1399.0
    }
   ],
   "BEL-SDU|qualquer|familia|pp": [
