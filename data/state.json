@@ -1,7 +1,9 @@
 {
  "alerted": {
+  "BEL-BSB|qualquer|adulto|pp": 674.0,
   "BEL-BSB|qualquer|familia|pp": 1193.0,
   "BEL-CGB|qualquer|adulto|pp": 1116.0,
+  "BEL-CNF|qualquer|adulto|pp": 948.0,
   "BEL-FOR|qualquer|adulto|pp": 568.0,
   "BEL-FOR|qualquer|familia|pp": 925.0,
   "BEL-GRU|qualquer|adulto|pp": 818.0,
@@ -70,7 +72,7 @@
     "ret": "2027-01-24"
    }
   },
-  "offset": 55
+  "offset": 16
  },
  "history": {
   "BEL-AJU|qualquer|adulto|pp": [
@@ -842,7 +844,7 @@
    },
    {
     "t": "2026-12-30",
-    "v": 1409.0
+    "v": 674.0
    }
   ],
   "BEL-BSB|qualquer|familia|pp": [
@@ -1932,7 +1934,7 @@
    },
    {
     "t": "2026-12-30",
-    "v": 1652.0
+    "v": 948.0
    }
   ],
   "BEL-CPV|qualquer|adulto|pp": [
@@ -2022,7 +2024,7 @@
    },
    {
     "t": "2026-12-30",
-    "v": 4753.0
+    "v": 4301.0
    }
   ],
   "BEL-CUZ|qualquer|adulto|pp": [
@@ -4202,7 +4204,7 @@
    },
    {
     "t": "2026-12-30",
-    "v": 1034.0
+    "v": 1005.0
    }
   ],
   "BEL-IGU|qualquer|adulto|pp": [
@@ -11020,6 +11022,7 @@
   "https://pontospravoar.com/nova-parceria-livelo-oferece-10-porcento-bonus-transferencia-pontos-premmia/",
   "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-transferencia-de-pontos-do-cartao/",
   "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros/",
-  "https://passageirodeprimeira.com/quando-vale-a-pena-transferir-pontos-livelo-para-o-latam-pass/"
+  "https://passageirodeprimeira.com/quando-vale-a-pena-transferir-pontos-livelo-para-o-latam-pass/",
+  "https://passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass/"
  ]
 }
