@@ -4,6 +4,7 @@
   "BEL-BSB|qualquer|adulto|pp": 611.0,
   "BEL-BSB|qualquer|familia|pp": 1193.0,
   "BEL-CGB|qualquer|adulto|pp": 1116.0,
+  "BEL-CGH|qualquer|adulto|pp": 1017.0,
   "BEL-CNF|qualquer|adulto|pp": 885.0,
   "BEL-CWB|qualquer|adulto|pp": 983.0,
   "BEL-FOR|qualquer|adulto|pp": 568.0,
@@ -25,7 +26,7 @@
  },
  "anywhere": {
   "deals": {},
-  "offset": 61
+  "offset": 20
  },
  "history": {
   "BEL-AJU|qualquer|adulto|pp": [
@@ -189,7 +190,7 @@
    },
    {
     "t": "2027-01-01",
-    "v": 9443.0
+    "v": 9442.0
    }
   ],
   "BEL-BOG|qualquer|adulto|pp": [
@@ -1610,6 +1611,10 @@
    {
     "t": "2026-12-31",
     "v": 2365.0
+   },
+   {
+    "t": "2027-01-01",
+    "v": 1017.0
    }
   ],
   "BEL-CGR|qualquer|adulto|pp": [
@@ -9883,7 +9888,7 @@
    },
    {
     "t": "2027-01-01",
-    "v": 1141.0
+    "v": 1078.0
    }
   ],
   "BEL-STM|qualquer|familia|pp": [
@@ -11156,6 +11161,7 @@
   "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-transferencia-de-pontos-do-cartao/",
   "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros/",
   "https://passageirodeprimeira.com/quando-vale-a-pena-transferir-pontos-livelo-para-o-latam-pass/",
-  "https://passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass/"
+  "https://passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass/",
+  "https://passageirodeprimeira.com/cartoes-que-permitem-transferir-pontos-para-programas-de-companhias-aereas-internacionais/"
  ]
 }
